@@ -85,4 +85,10 @@ public class Comercial extends Empleado {
         return super.getSueldoBase() + calcularExtra();
     }
 
+	@Override
+	protected Object stream() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
 }

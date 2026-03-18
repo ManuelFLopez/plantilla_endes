@@ -3,6 +3,9 @@ package com.endes.entidad;
  * Clase que representa a un empleado de tipo Técnico.
  * El sueldo base se incrementa según la categoría del técnico.
  */
+/**
+ * 
+ */
 public class Tecnico extends Empleado {
     private int categoria;
 
@@ -55,4 +58,10 @@ public class Tecnico extends Empleado {
     protected Double calcularExtra() {
         return categoria * 100.0;
     }
+
+	@Override
+	protected Object stream() {
+		// TODO Auto-generated method stub
+		return null;
+	}
 }
