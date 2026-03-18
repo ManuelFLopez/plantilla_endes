@@ -103,4 +103,6 @@ public abstract class Empleado {
      * @return Valor adicional al sueldo base.
      */
     protected abstract Double calcularExtra();
+
+	protected abstract Object stream();
 }

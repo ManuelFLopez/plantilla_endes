@@ -3,7 +3,6 @@ package com.endes.entidad;
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 /**
@@ -35,5 +34,15 @@ class PlantillaTest {
 
         // Verificar el mensaje de la excepción
         assertEquals("El empleado con DNI 11111111H ya está contratado", ex.getMessage());
+        
     }
+    
+    @Test
+    void testContratarEmpleado(Empleado empleado) {
+    	assertDoesNotThrow(() -> plantilla.contratarEmpleado(empleado));
+    }
+    @Test
+    void getEmpleadosPorNombre(String filtroNombre) {
+		assertDoesNotThrow(() -> plantilla.getEmpleadosPorNombre(filtroNombre));
+	}
 }
